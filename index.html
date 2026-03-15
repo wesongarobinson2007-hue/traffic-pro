@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚦 Smart Traffic Control System</h1>
+
+<div class="intersection">
+
+<!-- Vertical Road -->
+<div class="road vertical"></div>
+
+<!-- Horizontal Road -->
+<div class="road horizontal"></div>
+
+<!-- Traffic Lights -->
+<div class="traffic north">
+<div class="light red"></div>
+<div class="light yellow"></div>
+<div class="light green"></div>
+</div>
+
+<div class="traffic south">
+<div class="light red"></div>
+<div class="light yellow"></div>
+<div class="light green"></div>
+</div>
+
+<div class="traffic east">
+<div class="light red"></div>
+<div class="light yellow"></div>
+<div class="light green"></div>
+</div>
+
+<div class="traffic west">
+<div class="light red"></div>
+<div class="light yellow"></div>
+<div class="light green"></div>
+</div>
+
+<!-- Cars -->
+<div class="car northCar"></div>
+<div class="car southCar"></div>
+<div class="car eastCar"></div>
+<div class="car westCar"></div>
+
+</div>
+
+<div class="panel">
+
+<button onclick="startSystem()">Start</button>
+<button onclick="stopSystem()">Stop</button>
+<button onclick="emergency()">🚑 Emergency</button>
+<button onclick="toggleNight()">🌙 Day/Night</button>
+
+<p>Cars Passed: <span id="counter">0</span></p>
+
+</div>
+
+<script src="javaScript.js"></script>
+
+</body>
+</html>
+
